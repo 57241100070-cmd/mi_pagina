@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página de Ejemplo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>  
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: linear-gradient(to right, #7b2ff7, #f107a3);
+            color: white;
+        }
+
+        header {
+            background: rgba(0,0,0,0.6);
+            padding: 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5em;
+        }
+
+        main {
+            max-width: 800px;
+            margin: 10px auto;
+            padding: 10px;
+        }
+
+        .card {
+            background: rgba(0,0,0,0.4);
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 30px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Movimiento bonito en las tarjetas de info*/
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0px 8px 40px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            color: fuchsia;
+            position: relative;
+        }
+
+        /* Subrayado <3 */
+        h2::after {
+            content: "";
+            display: block;
+            width: 250px;
+            height: 3px;
+            background: #ffe97f;
+            border-radius: 2px;
+            margin-top: 5px;
+        }
+
+        h3 {
+            color: #ffe97f;
+        }
+
+        ul {
+            padding-left: 30px;
+            line-height: 1.8;
+        }
+
+        pre {
+            background: black;
+            color: #00ffcc;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        /* Imagen dentro de la card */
+        .card img {
+            display: block;
+            margin: 15px auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+
+        footer {
+            background: black;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+        footer p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <!-- ======= ENCABEZADO ======= -->
+    <header>
+        <h1>Arreglos - Estructuras de datos</h1>
+        <p>Apuntes para repaso 🎨</p>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>¿Qué es un arreglo?</h2>
+            <p>Un arreglo se define como una colección finita, homogénea y ordenada de elementos, <br>cada valor ocupa una posición identificada por un índice.</p>
+        </div>
+
+        <div class="card">
+            <h3>Características de los arreglos:</h3>
+            <ul>
+                <li><b>Finita:</b> todo arreglo tiene un límite, se debe determinar cúal es el número máximo de <br>elementos que formarán parte del arreglo.</li>
+                <li><b>Homogénea:</b> todos los elementos deben ser del mismo tipo.</li>
+                <li><b>Ordenada:</b> Se puede determinar cuáles son el primero, segundo, tercero, etc, <br>de elementos.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Ventajas del uso de Arreglos: </h3>
+            <ul>
+                <li>Permiten almacenar varios valores bajo el nombre de la misma variable. </li>
+                <li>Se puede acceder a cualquier elemento del arreglo directamente mediante su índice.</li>
+                <li>Nos permite usar ciclos (for, while).</li>
+                <li>Facilitan operaciones en grupo, ya que permiten aplicar operaciones masivas.</li>
+                <li>En muchos lenguajes, las cadenas (String) internamente se manejan como arreglos de caracteres, lo que permite acceder letra por letra.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Desventajas del uso de Arreglos:</h3>
+            <ul>
+                <li><b>Tamaño fijo:</b> en muchos lenguajes no se puede modificar el tamaño del arreglo una vez creado.</li>
+                <li> <b>Desperdicio de memoria:</b> si se declara un arreglo muy grande y se usan pocos elementos.</li>
+                <li>No permite almacenar tipos diferentes en un mismo arreglo.</li>
+                <li>Operaciones como inserciones o eliminaciones en medio del arreglo son costosas.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Estructura visual:</h3>
+            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEicKJLYqNVbA_FxIlHlj8dFoVDyeb24TMMjfvxhLx_v8dn9eD44Av958nOgOO2Bodg9A58MrKWS0BzeAFgc9GFTelvgmpvCCveuQwujUGsFJcK9C7CN76XAfXYp_jeFRK2Ba16FRoHmcawP/s1600/imagen+1.png" 
+            alt="Ejemplo de arreglo" 
+            width="600">
+        </div>
+
+        <div class="card">
+            <h3>Ejemplo en Java</h3>
+            <pre><code>
+int[] numeros = {1, 2, 3, 4, 5};  //Asignando valores que contendrá el arreglo 
+int[] numeros = new int[5]; // crea un arreglo de 5 enteros vacíos (0 por defecto)</code></pre>
+        </div>
+    </main>
+
+    <!-- ======= PIE DE PÁGINA ======= -->
+    <footer>
+        <p>Elaborado por América <3💻</p>
+    </footer>
+</body>
+</html>
+
